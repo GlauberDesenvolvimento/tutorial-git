@@ -1,4 +1,4 @@
-**Comandos utilizados no projeto**
+**Comandos Mais utilizados**
 
 ---
 - ssh-keygen *(Cria as chaves pública e privada para clonar repositório hospedado via ssh)*
